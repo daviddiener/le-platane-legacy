@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+       "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+  <title>Le Platane - Impressions of the property</title>
+  <!-- Dublin Core -->
+    <meta name="DC.title" content="Le Platane - Impressions of the property" />
+    <meta name="DC.date" scheme="DCTERMS.W3CDTF" content="2011-05-12" />
+    <meta name="DC.creator" content="Christa Horf" />
+    <meta name="DC.publisher" content="tglinux - webdesign" />
+    <meta name="DC.subject" xml:lang="en" content="Impressions" />
+    <meta name="DC.description" xml:lang="en" content="Impressions of the property Le Platane in Lunel, Lafrancaise." />
+    <meta name="DC.coverage.spatial" scheme="Point" content="name=Lunel Le Platane, 82130 Lafrancaise; east=1.20; north=44.14" />
+    <meta name="DC.relation" scheme="URI" content="http://www.leplatane-lafrancaise.com/en" />
+    <meta name="DC.identifier" scheme="URI" content="http://www.leplatane-lafrancaise.com/en/estate.htm" />
+    <meta name="DC.format.medium" scheme="DCTERMS.IMT" content="text/html" />
+    <meta name="DC.language" scheme="DCTERMS.RFC3066" content="en" />
+    <meta name="DC.type" scheme="DCMIType" content="Image" />
+  <!-- Dublin Core -->
+  <meta http-equiv="content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <meta http-equiv="content-language" content="en" />
+  <meta name="language" content="en" />
+  <meta name="robots" content="index, follow" />
+  <meta name="description" xml:lang="en" content="Impressions of the property Le Platane in Lunel, Lafrancaise." />
+  <meta name="keywords" xml:lang="en" content="Le Platane, Lafrancaise, the property" />
+  <link rel="shortcut icon" type="image/x-icon" href="leplatane.ico" />
+  <link rel="stylesheet" type="text/css" href="/design/design.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="/design/print.css" media="print" />
+</head>
+<body>
+<div id="mainbox">
+  <div id="sitebox">
+    <ul>
+      <li><a id="nav0" name="navigation0" tabindex="0" title="An Introduction of the property Le Platane" href="./welcome.htm">Welcome</a></li>
+      <li class="current"><a class="link-shown" id="nav1" name="navigation1" tabindex="1" href="./estate.htm">Property</a></li>
+      <li><a id="nav2" name="navigation2" tabindex="2" title="Informations and pictures of the guestrooms" href="./rooms.htm">Rooms</a></li>
+      <li><a id="nav3" name="navigation3" tabindex="3" title="Our selection of local french food" href="./cuisine.htm">Cuisine</a></li>
+      <li><a id="nav4" name="navigation4" tabindex="4" title="Overview about prices for rooms and meals" href="./prices.htm">Prices</a></li>
+      <li><a id="nav5" name="navigation5" tabindex="5" title="Possible leisure activities" href="./activities.htm">Activities</a></li>
+      <li><a id="nav6" name="navigation6" tabindex="6" title="Your way to us" href="./about.htm">Directions</a></li>
+      <li><a id="nav7" name="navigation7" tabindex="7" title="About us" href="./form.htm">Contact</a></li>
+    </ul>
+  </div>
+  <div id="headerbox">
+    <div id="headline-shadow"><h1>Le Platane</h1></div>
+    <div id="headline"><h2><a class="first" id="nav42" name="navigation42" tabindex="42" href="./index.htm" title="back to starting side">L</a>e Platane</h2></div>
+    <p><span>_____________________________________________</span> Lafrançaise <span>__</span></p>
+  </div>
+  <div id="navibox"><h3>Pictures of the Property</h3></div>
+  <div id="textbox">
+  <!-- CONTENT -->
+    <img class="box" src="/design/graphics/estate/0001_350.jpg" alt="Maison LePlatane (0001_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0002_350.jpg" alt="Maison LePlatane (0002_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0003_350.jpg" alt="Maison LePlatane (0003_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0004_350.jpg" alt="Maison LePlatane (0004_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0005_350.jpg" alt="Maison LePlatane (0005_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0006_350.jpg" alt="Maison LePlatane (0006_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0007_350.jpg" alt="Maison LePlatane (0007_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0010_350.jpg" alt="Maison LePlatane (0010_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0011_350.jpg" alt="Maison LePlatane (0011_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0012_350.jpg" alt="Maison LePlatane (0012_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0013_350.jpg" alt="Maison LePlatane (0013_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0014_350.jpg" alt="Maison LePlatane (0014_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0015_350.jpg" alt="Maison LePlatane (0015_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0016_350.jpg" alt="Maison LePlatane (0016_350.jpg)" />
+    <img class="box" src="/design/graphics/estate/0017_350.jpg" alt="Maison LePlatane (0017_350.jpg)" />
+  <!-- CONTENT -->
+  </div>
+  <br class="wash" />
+  <div id="footerbox">
+    <p class="notice"><img src="/design/icons/leave-green16r.png" alt="leave-green16r.png" /> phone: <span class="important">(0033) - (0)5 63 65 92 18</span><img src="/design/icons/leave-green16r.png" alt="leave-green16r.png" /> e-&#x6D;ail: <span class="important">&#x76;&#105;&#115;&#105;&#116;&#101;&#117;&#114;&#115;&#x40;leplatane-lafrancaise&#46;&#x63;&#x6F;&#x6D;</span></p>
+  </div>
+</div>
+</body>
+</html>

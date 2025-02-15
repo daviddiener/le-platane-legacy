@@ -1,0 +1,12 @@
+# robots.txt für leplatane-lafrancaise.com
+# Diese Webcrawler schließen wir aus
+User-agent: Sidewinder
+Disallow: /
+ 
+User-agent: Microsoft.URL.Control
+Disallow: /
+ 
+# Diese Verzeichnisse/Dateien sollen nicht durchsucht werden
+User-agent: *
+Disallow: /form.htm
+Disallow: /design/background/

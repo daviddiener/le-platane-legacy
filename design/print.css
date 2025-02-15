@@ -1,0 +1,23 @@
+/*
+   Style Sheet - Version 02
+   Name:      print.css
+   Project:   http://www.leplatane-lafrancaise.com
+   Created:   Wed Mar  9 15:24:21 CET 2011
+   Author:    Thomas Gsaenger
+*/
+
+/* layed out the @media print rule */
+/* not available any more:  @page { size: 21.0cm 29.7cm; } */
+* { background: #fff; color: #494949; }
+html { font: 100%/1.5 Georgia, serif; }
+#headline-shadow, #sitebox ul, #headerbox p, #promobox, #footerbox img { display: none; }
+#footerbox { clear: both; border-top: thin solid; font-size: 7pt; text-align: center; }
+#textbox img { float: left; border: solid 0; margin: 5pt; }
+form, iframe, map[id='Landkarte'] { display: none; } /* FORM MAILER AND MAPS */
+a[title='GoogleMap'] { display: none; }
+a[class='imgref'] { display: none; } /* Gîtes de France Logo */
+span[class='gallery'] { display: none; } /* HOVER PICS */
+img[class='box'] { display: none; } /* KITCHEN PICS */
+p[class='infohead'] { text-decoration: underline; }
+table, tbody { clear: both; margin: auto; page-break-inside: avoid; font-size: 8pt; }
+th img { display: none; } /* TABLE HEADER ICONS */

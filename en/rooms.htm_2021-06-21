@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+       "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+  <title>Le Platane - The guest rooms</title>
+  <!-- Dublin Core -->
+    <meta name="DC.title" content="Le Platane - The guest rooms" />
+    <meta name="DC.date" scheme="DCTERMS.W3CDTF" content="2011-05-12" />
+    <meta name="DC.creator" content="Christa Horf" />
+    <meta name="DC.publisher" content="tglinux - webdesign" />
+    <meta name="DC.subject" xml:lang="en" content="The guest rooms" />
+    <meta name="DC.description" xml:lang="en" content="Informations and pictures of the guest rooms." />
+    <meta name="DC.coverage.spatial" scheme="Point" content="name=Lunel Le Platane, 82130 Lafrancaise; east=1.20; north=44.14" />
+    <meta name="DC.relation" scheme="URI" content="http://www.leplatane-lafrancaise.com/en" />
+    <meta name="DC.identifier" scheme="URI" content="http://www.leplatane-lafrancaise.com/en/rooms.htm" />
+    <meta name="DC.format.medium" scheme="DCTERMS.IMT" content="text/html" />
+    <meta name="DC.language" scheme="DCTERMS.RFC3066" content="en" />
+    <meta name="DC.type" scheme="DCMIType" content="Dataset" />
+  <!-- Dublin Core -->
+  <meta http-equiv="content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <meta http-equiv="content-language" content="en" />
+  <meta name="language" content="en" />
+  <meta name="robots" content="index, follow" />
+  <meta name="description" xml:lang="en" content="Informations and pictures of the guestrooms." />
+  <meta name="keywords" xml:lang="en" content="Le Platane, guestrooms" />
+  <link rel="top" title="Le Platane - Lunel, Lafrancaise" href="./index.html" />
+  <link rel="subsection" title="guestroom N°1" href="./room01.htm" />
+  <link rel="subsection" title="guestroom N°2" href="./room02.htm" />
+  <link rel="subsection" title="guestroom N°3" href="./room03.htm" />
+  <link rel="shortcut icon" type="image/x-icon" href="leplatane.ico" />
+  <link rel="stylesheet" type="text/css" href="/design/design.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="/design/print.css" media="print" />
+</head>
+<body>
+<div id="mainbox">
+  <div id="sitebox">
+    <ul>
+      <li><a id="nav0" name="navigation0" tabindex="0" title="An Introduction of the property Le Platane" href="./welcome.htm">Welcome</a></li>
+      <li><a id="nav1" name="navigation1" tabindex="1" title="Impressions of the property Le Platane" href="./estate.htm">Property</a></li>
+      <li class="current"><a class="link-shown" id="nav2" name="navigation2" tabindex="2" href="./rooms.htm">Rooms</a></li>
+      <li><a id="nav3" name="navigation3" tabindex="3" title="Our selection of local french food" href="./cuisine.htm">Cuisine</a></li>
+      <li><a id="nav4" name="navigation4" tabindex="4" title="Overview about prices for rooms and meals" href="./prices.htm">Prices</a></li>
+      <li><a id="nav5" name="navigation5" tabindex="5" title="Possible leisure activities" href="./activities.htm">Activities</a></li>
+      <li><a id="nav6" name="navigation6" tabindex="6" title="Your way to us" href="./about.htm">Directions</a></li>
+      <li><a id="nav7" name="navigation7" tabindex="7" title="About us" href="./form.htm">Contact</a></li>
+    </ul>
+  </div>
+  <div id="headerbox">
+    <div id="headline-shadow"><h1>Le Platane</h1></div>
+    <div id="headline"><h2><a class="first" id="nav42" name="navigation42" tabindex="42" href="./index.htm" title="back to starting side">L</a>e Platane</h2></div>
+    <p>
+      <span>_____________________________________________</span> Lafrançaise<span>__</span>
+    </p>
+  </div>
+  <div id="navibox"><h3>The rooms</h3></div>
+  <div id="textbox" class="chambre">
+  <!-- CONTENT -->
+    <p class="notice"><a class="exlink0" id="nav11" name="navigation11" tabindex="11" title="Salon"><img class="centerfold" src="/design/graphics/rooms/cimg4007_300.jpg" alt="Salon (cimg4007_300.jpg)" /><span class="gallery"><img src="/design/graphics/rooms/cimg4007.jpg" alt="Salon (cimg4007.jpg)" /></span></a>guest salon</p>
+    <br class="wash" />
+    <table rules="all">
+    <colgroup>
+	<col class="evdate" />
+	<col class="evdesc" />
+	<col class="evindex" />
+    </colgroup>
+      <thead>
+	<tr>
+	  <th><img src="/design/icons/group.png" alt="group icon" />People</th>
+	  <th><img src="/design/icons/pen24.png" alt="pencil icon" />Description</th>
+	  <th><img src="/design/icons/photo02.png" alt="image icon" />Picture</th>
+	</tr>
+      </thead>
+      <tfoot>
+	<tr><td colspan="3">Last actualization: <span class="important">2011-05-10</span></td></tr>
+      </tfoot>
+      <tbody>
+	<tr>
+	  <td><p>2 - 4</p></td>
+	  <td>
+	    <p>In the south-east corner of the house, facing the park:</p>
+	      <ul>
+		<li>32 sq.m. room</li>
+		<li>Bed 1.6m x 2.0m</li>
+		<li>Seating area</li>
+		<li>Shower and toilet</li>
+	      </ul>
+	  <p>Additional beds on demand</p></td>
+	  <td class="click"><a class="imgrefblk" id="nav8" name="navigation8" tabindex="8" href="./room01.htm" title="guestroom N°1"><img src="/design/graphics/rooms/cimg3986_150.jpg" alt="room N°1 (3986_150.jpg)" /></a></td>
+	</tr>
+	<tr>
+	  <td><p>2 - 4</p></td>
+	  <td>
+	    <p>In the south-west corner of the house with a view of the setting sun:</p>
+	      <ul>
+		<li>30 sq.m. room</li>
+		<li>Bed 1.6m x 2.0m</li>
+		<li>Seating area</li>
+		<li>Shower and toilet</li>
+	      </ul>
+	  <p>Additional beds on demand</p>
+	  </td>
+	  <td class="click"><a class="imgrefblk" id="nav9" name="navigation9" tabindex="9" title="guestroom N°2" href="./room02.htm"><img src="/design/graphics/rooms/cimg0950_150.jpg" alt="room N°2 (cimg0950_150.jpg)" /></a></td>
+	</tr>
+	<tr>
+	  <td><p>2 - 3</p></td>
+	  <td>
+	    <p>Guests are greeted by the rising sun through its two windows:</p>
+	    <ul>
+		<li>22 sq.m. room</li>
+		<li>Two beds 0.90m x 1.90m</li>
+		<li>Shower and toilet</li>
+	    </ul>
+	    <p>Additional beds on demand</p>
+	  </td>
+	  <td class="click">
+	    <a class="imgrefblk" id="nav10" name="navigation10" tabindex="10" title="guestroom N°3" href="./room03.htm"><img src="/design/graphics/rooms/cimg4009_150.jpg" alt="room N°3 (4009_150.jpg)" /></a>
+	  </td>
+	</tr>
+      </tbody>
+    </table>
+  <!-- CONTENT -->
+  </div>
+  <br class="wash" />
+  <div id="footerbox">
+    <p class="notice"><img src="/design/icons/leave-green16r.png" alt="leave-green16r.png" /> phone: <span class="important">(0033) - (0)5 63 65 92 18</span><img src="/design/icons/leave-green16r.png" alt="leave-green16r.png" /> e-&#x6D;ail: <span class="important">&#x76;&#105;&#115;&#105;&#116;&#101;&#117;&#114;&#115;&#x40;leplatane-lafrancaise&#46;&#x63;&#x6F;&#x6D;</span></p>
+  </div>
+</div>
+</body>
+</html>

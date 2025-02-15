@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+       "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head>
+  <title>Le Platane - About us</title>
+  <!-- Dublin Core -->
+    <meta name="DC.title" content="Le Platane - About us" />
+    <meta name="DC.date" scheme="DCTERMS.W3CDTF" content="2015-06-08" />
+    <meta name="DC.creator" content="Christa Horf" />
+    <meta name="DC.publisher" content="tglinux - webdesign" />
+    <meta name="DC.subject" xml:lang="en" content="contact informations" />
+    <meta name="DC.description" xml:lang="en" content="Possibilities of getting in contact with Le Platane." />
+    <meta name="DC.coverage.spatial" scheme="Point" content="name=Lunel Le Platane, 82130 Lafrançaise; east=1.20; north=44.14" />
+    <meta name="DC.relation" scheme="URI" content="http://www.leplatane-lafrancaise.com/en" />
+    <meta name="DC.identifier" scheme="URI" content="http://www.leplatane-lafrancaise.com/en/form.htm" />
+    <meta name="DC.format" scheme="DCTERMS.IMT" content="text/html" />
+    <meta name="DC.language" scheme="DCTERMS.RFC3066" content="en" />
+    <meta name="DC.type" scheme="DCMIType" content="Interactive Resource" />
+  <!-- Dublin Core -->
+  <meta http-equiv="content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <meta http-equiv="content-language" content="en" />
+  <meta name="language" content="en" />
+  <meta name="robots" content="noindex, follow" />
+  <meta name="description" xml:lang="en" content="Possibilities of getting in contact with Le Platane." />
+  <meta name="keywords" xml:lang="en" content="Le Platane, contact informations" />
+  <link rel="shortcut icon" type="image/x-icon" href="leplatane.ico" />
+  <link rel="stylesheet" type="text/css" href="/design/design.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="/design/print.css" media="print" />
+  <script type="text/javascript" src="/design/scripts-leplatane.js"></script>
+</head>
+<body>
+<div id="mainbox">
+  <div id="sitebox">
+    <ul>
+      <li><a id="nav0" name="navigation0" tabindex="0" title="An Introduction of the property Le Platane" href="./welcome.htm">Welcome</a></li>
+      <li><a id="nav1" name="navigation1" tabindex="1" title="Impressions of the property Le Platane" href="./estate.htm">Property</a></li>
+      <li><a id="nav2" name="navigation2" tabindex="2" title="Informations and pictures of the guestrooms" href="./rooms.htm">Rooms</a></li>
+      <li><a id="nav3" name="navigation3" tabindex="3" title="Our selection of local french food" href="./cuisine.htm">Cuisine</a></li>
+      <li><a id="nav4" name="navigation4" tabindex="4" title="Overview about prices for rooms and meals" href="./prices.htm">Prices</a></li>
+      <li><a id="nav5" name="navigation5" tabindex="5" title="Possible leisure activities" href="./activities.htm">Activities</a></li>
+      <li><a id="nav6" name="navigation6" tabindex="6" title="Your way to us" href="./about.htm">Directions</a></li>
+      <li class="current"><a class="link-shown" id="nav7" name="navigation7" tabindex="7" href="./form.htm">Contact</a></li>
+    </ul>
+  </div>
+  <div id="headerbox">
+    <div id="headline-shadow"><h1>Le Platane</h1></div>
+    <div id="headline"><h2><a class="first" id="nav42" name="navigation42" tabindex="42" href="./index.htm" title="back to starting side">L</a>e Platane</h2></div>
+    <p><span>_____________________________________________</span> Lafrançaise <span>__</span></p>
+  </div>
+  <div id="navibox"><h3>Official Details</h3></div>
+<!-- CONTENT -->
+  <div id="textbox" class="contact">
+
+    <div class="infocards">
+	<p class="infohead">Owner</p>
+	  <p class="nice">Mme Horf Christa</p>
+	<p class="infohead">&#x41;ddress</p>
+	  <p class="nice">427 route de Lunel<br />82130 Lafrançaise</p>
+	<p class="infohead">Telephone</p>
+	  <p class="nice">(0033) - (0)5 63 65 92 18</p>
+	<p class="infohead">Mobile</p>
+	  <p class="nice">0673 - 30 93 62</p>
+    </div>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  <form action="/system-cgi/formmail.pl" method="post">
+    <div>
+      <input type="hidden" name="recipient" value="&#x76;&#105;&#115;&#105;&#116;&#101;&#117;&#114;&#115;&#x40;leplatane-lafrancaise&#46;&#x63;&#x6F;&#x6D;" />
+      <input type="hidden" name="env_report" value="REMOTE_HOST, REMOTE_ADDR_IP, HTTP_USER_AGENT" />
+      <input type="hidden" name="redirect" value="http://www.leplatane-lafrancaise.com/en/thanks.htm" />
+      <input type="hidden" name="required" value="realname,email" />
+      <input type="hidden" name="missing_fields_redirect" value="http://www.leplatane-lafrancaise.com/en/nono.htm" />
+    </div>
+    <fieldset><legend class="outside">send a message</legend>
+	  <p class="datetime"><script type="text/javascript">
+	      <!--
+		DayDate_en();
+	      // -->
+	  </script></p>
+      <fieldset class="personality"><legend>Your message:</legend>
+	  <label for="name">Name:&nbsp;&nbsp;&nbsp;<input class="textfield" type="text" id="name" name="realname" title="Please enter your name" /><br /></label>
+	  <label for="email">&#x45;-&#x4D;&#x40;&#x69;&#x6C;:&nbsp;<input class="textfield" type="text" id="email" name="email" title="Please enter your e-ma&#x69;&#x6C;" /><br /></label>
+	  <label for="subject">Subject:<input class="textfield" type="text" id="subject" name="subject" /><br /></label>
+	  <textarea rows="9" cols="69" id="comment" name="comment"></textarea>
+      </fieldset>
+      <fieldset class="buttons">
+	<button class="submit" type="submit" id="submit" name="submit" value="Send" title="OKAY">Send</button>
+	<button class="reset" type="reset" id="reset" name="reset" value="Cancel" title="RESET">Cancel</button>
+      </fieldset>
+    </fieldset>
+  </form>
+  <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
+  </div>
+<!-- CONTENT -->
+  <br class="wash" />
+  <div id="footerbox">
+    <p class="notice"><img src="/design/icons/leave-green16r.png" alt="leave-green16r.png" /> e-&#x6D;ail: <span class="important">&#x76;&#105;&#115;&#105;&#116;&#101;&#117;&#114;&#115;&#x40;leplatane-lafrancaise&#46;&#x63;&#x6F;&#x6D;</span></p>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+       "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr">
+<head>
+  <title>Le Platane - Les Tarifs</title>
+  <!-- Dublin Core -->
+    <meta name="DC.title" content="Le Platane - Les Tarifs" />
+    <meta name="DC.date" scheme="DCTERMS.W3CDTF" content="2015-06-08" />
+    <meta name="DC.creator" content="Christa Horf" />
+    <meta name="DC.publisher" content="tglinux - webdesign" />
+    <meta name="DC.subject" xml:lang="fr" content="Les Tarifs" />
+    <meta name="DC.description" xml:lang="fr" content="Prix des chambres et table d’hôtes dans la Maison 'Le Platane'." />
+    <meta name="DC.coverage.spatial" scheme="Point" content="name=Lunel Le Platane, 82130 Lafrançaise; east=1.20; north=44.14" />
+    <meta name="DC.relation" scheme="URI" content="http://www.leplatane-lafrancaise.com" />
+    <meta name="DC.identifier" scheme="URI" content="http://www.leplatane-lafrancaise.com/cuisine.htm" />
+    <meta name="DC.format.medium" scheme="DCTERMS.IMT" content="text/html" />
+    <meta name="DC.language" scheme="DCTERMS.RFC3066" content="fr" />
+    <meta name="DC.type" scheme="DCMIType" content="Dataset" />
+  <!-- Dublin Core -->
+  <meta http-equiv="content-type" content="application/xhtml+xml; charset=UTF-8" />
+  <meta http-equiv="content-language" content="fr" />
+  <meta name="language" content="fr" />
+  <meta name="robots" content="index, follow" />
+  <meta name="description" xml:lang="fr" content="Prix des chambres et table d’hôtes dans la Maison 'Le Platane'." />
+  <meta name="keywords" xml:lang="fr" content="Le Platane, Chambres d'hôtes, Tarifs" />
+  <link rel="shortcut icon" type="image/x-icon" href="leplatane.ico" />
+  <link rel="stylesheet" type="text/css" href="./design/design.css" media="screen" />
+  <link rel="stylesheet" type="text/css" href="./design/print.css" media="print" />
+</head>
+<body>
+<div id="mainbox">
+  <div id="sitebox">
+    <ul>
+      <li><a id="nav0" name="navigation0" tabindex="0" title="Soyez le bienvenu" href="/welcome.htm">Accueil</a></li>
+      <li><a id="nav1" name="navigation1" tabindex="1" title="La Maison Le Platane" href="./estate.htm">La Propriété</a></li>
+      <li><a id="nav2" name="navigation2" tabindex="2" title="Les Chambres" href="./rooms.htm">Chambres d'hôtes</a></li>
+      <!-- li><a id="nav3" name="navigation3" tabindex="3" title="Notre cuisine" href="./cuisine.htm">Table d'hôtes</a></li -->
+      <li class="current"><a class="link-shown" id="nav4" name="navigation4" tabindex="4" title="Les tarifs pour chambres et tables" href="./prices.htm">Tarifs</a></li>
+      <li><a id="nav5" name="navigation5" tabindex="5" title="Loisirs" href="./activities.htm">Activités et loisirs</a></li>
+      <li><a id="nav6" name="navigation6" tabindex="6" title="Plan d'accès - bon voyage" href="./about.htm">Plan d'accès</a></li>
+      <li><a id="nav7" name="navigation7" tabindex="7" title="Mentions légales - a propos de nous" href="./form.htm">Contact</a></li>
+    </ul>
+  </div>
+  <div id="headerbox">
+    <div id="headline-shadow"><h1>Le Platane</h1></div>
+    <div id="headline"><h2><a class="first" id="nav42" name="navigation42" tabindex="42" href="./index.html" title="Au côté de commencement">L</a>e Platane</h2></div>
+    <p><span>_____________________________________________</span> Lafrançaise <span>__</span></p>
+  </div>
+  <div id="navibox"><h3>Prix des chambres et table d’hôtes</h3></div>
+  <div id="textbox" class="tarifs">
+  <!-- CONTENT -->
+  <p>Prix des chambres d’hôtes <span class="important">par nuit</span> (petit déjeuner compris)</p>
+  <table rules="all">
+  <colgroup>
+      <col class="personnes" />
+      <col class="prix" />
+  </colgroup>
+    <thead>
+      <tr>
+	<th><img src="./design/icons/people.png" alt="people icon" />Personnes</th>
+	<th><img src="./design/icons/calc24.png" alt="calculator icon" />Prix</th>
+      </tr>
+    </thead>
+    <tfoot>
+      <tr><td colspan="2"><p>lit bébé gratuit</p></td></tr>
+    </tfoot>
+    <tbody>
+      <tr>
+	<td><p>une personne</p></td>
+	<td><p>70,00 €</p></td>
+      </tr>
+      <tr>
+	<td><p>deux personnes</p></td>
+	<td><p>75,00 €</p></td>
+      </tr>
+      <tr>
+	<td><p>lit supplémentaire</p></td>
+	<td><p>25,00 €</p></td>
+      </tr>
+    </tbody>
+  </table>
+<!-- p>Table d’hôtes</p><p>Le menu <span class="important">comprend</span>:  l'apéritif, un potage, une entrée, un plat principal, 
+fromage, dessert, vin</p -->
+  <table rules="all">
+  <colgroup>
+      <col class="personnes" />
+      <col class="prix" />
+  </colgroup>
+    <thead>
+      <tr>
+	<th><img src="./design/icons/people.png" alt="people icon" />Personnes</th>
+	<th><img src="./design/icons/calc24.png" alt="calculator icon" />Prix</th>
+      </tr>
+    </thead>
+    <tfoot>
+      <tr><td colspan="2"><p>Dernière actualisation: <span class="important">2011-02-06</span></p></td></tr>
+    </tfoot>
+    <tbody>
+      <tr>
+	<td><p>Adulte</p></td>
+	<td><p>25,00 €</p></td>
+      </tr>
+      <tr>
+	<td><p>Enfants jusqu'à 10 ans</p></td>
+	<td><p>12,50 €</p></td>
+      </tr>
+    </tbody>
+  </table>
+  <!-- CONTENT -->
+  </div>
+  <br class="wash" />
+  <div id="footerbox">
+    <p class="notice"><img src="./design/icons/leave-green16r.png" alt="leave-green16r.png" /> Téléphone: <span class="important">(0033) - (0)5 63 65 92 18</span><img src="./design/icons/leave-green16r.png" alt="leave-green16r.png" /> E-&#x6D;ail: <span class="important">&#x76;&#105;&#115;&#105;&#116;&#101;&#117;&#114;&#115;&#x40;leplatane-lafrancaise&#46;&#x63;&#x6F;&#x6D;</span></p>
+  </div>
+</div>
+</body>
+</html>
