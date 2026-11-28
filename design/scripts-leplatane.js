@@ -62,31 +62,3 @@ function DayDate_en() {
       }
       document.write(getDateStrWithDOW());
 }
-
-function sendMailto(form, lang) {
-  var name = (form.realname.value || "").replace(/^\s+|\s+$/g, "");
-  var email = (form.email.value || "").replace(/^\s+|\s+$/g, "");
-  var subject = (form.subject.value || "").replace(/^\s+|\s+$/g, "");
-  var comment = form.comment.value || "";
-
-  if (!name || !email) {
-    alert(lang === "fr"
-      ? "Veuillez renseigner votre nom et votre e-mail."
-      : "Please enter your name and e-mail address.");
-    return false;
-  }
-
-  var recipient = "le_platane" + "@" + "orange.fr";
-  var bodyLines = [
-    (lang === "fr" ? "Nom: " : "Name: ") + name,
-    "E-mail: " + email,
-    "",
-    comment
-  ];
-  var mailtoUrl = "mailto:" + recipient
-    + "?subject=" + encodeURIComponent(subject || (lang === "fr" ? "Contact Le Platane" : "Contact Le Platane"))
-    + "&body=" + encodeURIComponent(bodyLines.join("\n"));
-
-  window.location.href = mailtoUrl;
-  return false;
-}

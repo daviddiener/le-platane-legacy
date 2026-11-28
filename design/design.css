@@ -188,6 +188,21 @@ iframe.weather { border: 0; float: right; height: 15.950em; margin: 0; padding: 
 #textbox.contact fieldset.buttons button { color: #776c55; font-family: "DejaVu Serif", Georgia, serif; font-size: 0.625em; font-variant: small-caps; font-weight: 700; letter-spacing: 0.125em; }
 #textbox.contact fieldset.buttons button:hover.reset { color: #f00; }
 #textbox.contact fieldset.buttons button:hover.submit { color: #446622; }
+#textbox.contact fieldset.buttons a.mailto-button {
+   display: inline-block;
+   padding: 0.45em 1.2em;
+   margin: 0.4em 0;
+   border: thin solid #776c55;
+   background: transparent url(./background/trans21.png) repeat top left;
+   color: #776c55;
+   font-family: "DejaVu Serif", Georgia, serif;
+   font-size: 0.85em;
+   font-variant: small-caps;
+   font-weight: 700;
+   letter-spacing: 0.125em;
+   text-decoration: none;
+}
+#textbox.contact fieldset.buttons a.mailto-button:hover { color: #446622; border-color: #446622; }
 #textbox.contact legend { color: #776c55; font-family: "DejaVu Serif", Georgia, serif; font-size: 0.950em; font-variant: small-caps; font-weight: 500; letter-spacing: 0.125em; }
 #textbox.contact legend.outside { background: transparent url(./background/trans21.png) repeat top left; margin: 0.125em 0 0.125em 1.313em; }
 #textbox.contact label {
