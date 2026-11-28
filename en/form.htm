@@ -64,15 +64,7 @@
 	  <p class="nice">(0033) - (0)6 85 22 15 77</p>
     </div>
   <!-- ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ -->
-  <form action="/system-cgi/formmail.pl" method="post">
-    <div>
-      <!-- input type="hidden" name="recipient" value="&#x76;&#105;&#115;&#105;&#116;&#101;&#117;&#114;&#115;&#x40;leplatane-lafrancaise&#46;&#x63;&#x6F;&#x6D;" / -->
-      <input type="hidden" name="recipient" value="&#x6c;&#x65;_&#x70;&#x6c;&#x61;&#x74;&#x61;&#x6e;&#x65;&#x40;orange&#46;&#x66;&#x72;" />
-      <input type="hidden" name="env_report" value="REMOTE_HOST, REMOTE_ADDR_IP, HTTP_USER_AGENT" />
-      <input type="hidden" name="redirect" value="http://www.leplatane-lafrancaise.com/en/thanks.htm" />
-      <input type="hidden" name="required" value="realname,email" />
-      <input type="hidden" name="missing_fields_redirect" value="http://www.leplatane-lafrancaise.com/en/nono.htm" />
-    </div>
+  <form action="mailto:&#x6c;&#x65;_&#x70;&#x6c;&#x61;&#x74;&#x61;&#x6e;&#x65;&#x40;orange&#46;&#x66;&#x72;" method="get" onsubmit="return sendMailto(this, 'en');">
     <fieldset><legend class="outside">send a message</legend>
 	  <p class="datetime"><script type="text/javascript">
 	      <!--
